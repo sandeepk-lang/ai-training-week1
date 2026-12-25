@@ -34,4 +34,3 @@ plt.show()
 
 
 
-print("Chart saved successfully")
